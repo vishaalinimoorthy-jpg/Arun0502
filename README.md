@@ -1,0 +1,13 @@
+src/
+ main/
+  java/
+   com.example.demo/
+     controller/
+     service/
+     dao/
+     model/
+  webapp/
+    WEB-INF/
+      views/
+        viewRestaurants.jsp
+        addRestaurant.jsp
